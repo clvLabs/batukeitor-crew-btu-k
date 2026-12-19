@@ -47,6 +47,9 @@ name: Medley 2026
 # - Funky: Final
 # - Samba Afro: Break 2
 # - Samba Afro: Base
+# - Samba de coesão: Break "buey"    (Añadido 261219)
+# - Samba de coesão: Base            (Añadido 261219)
+# - Samba de coesão: Corte 5         (Añadido 261219)
 # - Calango: Break "tijeras vertical"
 # - Calango: Base
 # - Calango: Break "tijeras horizontal" (falso final)
@@ -79,6 +82,12 @@ score:
   afro-1234 afro-1234 afro-1234 afro-1234
   afro-batuka
   afro-base afro-base afro-base afro-base
+  ---
+  coesao_buey
+  coesao_base coesao_base
+  coesao_c5i
+  coesao_c5s coesao_c5s
+  coesao_c5ch coesao_c5rp coesao_c5ag coesao_c5cx
   ---
   calango-ctjv
   calango-base calango-base calango-base calango-base
@@ -337,6 +346,138 @@ sections:
       CX: "--XX--X---XX--X---XX--X---XX--X-"
       S3: "X   XXXXXXXXXXXXX   XXXXXXXXXXXX"
       S1: "X X X   X   X X X X X   X   X X "
+
+  coesao_buey:
+    name: Coesão - Corte "buey"
+    color: "#FF7373"
+    tracks:
+      #   "1---2---3---4---
+      CH: "XX              "
+      AG: "XX              "
+     #TB: "XX              "
+      RP: "XX              "
+      CX: "XX              "
+      S3: "XX         XX XX"
+      S1: "XX              "
+
+  coesao_base:
+    name: Coesão - Base
+    color: "#006000"
+    #
+    # Si hay TB, RP debería hacer "X--XX--XX--XX--XX--XX--XX--XX--XX--XX--XX--XX--XXXXXXXXXXXXXX X "
+    #
+    tracks:
+      #   "1---2---3---4---1---2---3---4---1---2---3---4---1---2---3---4---"
+      CH: "X--XX--XX--XX--XX--XX--XX--XX--XX--XX--XX--XX--XXXXXXXXXXXXXX X "
+      AG: "- XXX -- X XX --- XXX -- X XX --- XXX -- X XX   XXXXXXXXXXXXX - "
+     #TB: "  XX  X   XX  X   XX  X   XX  X   XX  X   XX  X XXXXXXXXXXXXX X "
+      RP: "  XX  X   XX  X   XX  X   XX  X   XX  X   XX  X XXXXXXXXXXXXX X "
+      CX: "X--XX--XX--XX--XX--XX--XX--XX--XX--XX--XX--XX--XXXXXXXXXXXXXX X "
+      S3: "X       X   XXXXX       X  XX XXX       X   XXXXX       X  XX XX"
+      S1: "    X       X       X       X       X       X       X       X   "
+
+  coesao_c5i:
+    name: Coesão - Corte 5 (intro)
+    color: "#3F24BC"
+    tracks:
+      #   "1---2---3---4---
+      DD: "            X   "
+      CH: "X  X  X X       "
+      AG: "X  X  X X       "
+     #TB: "X  X  X X       "
+      RP: "X  X  X X       "
+      CX: "X  X  X X       "
+      S3: "X  X  X X       "
+      S1: "X  X  X X       "
+
+  coesao_c5s:
+    name: Coesão - Corte 5 (surdos)
+    color: "#5D45CD"
+    tracks:
+      #   "1---2---3---4---1---2---3---4---
+      CH: "    X       X       X       X   "
+      AG: "    X       X       X       X   "
+     #TB: "    X       X       X       X   "
+      RP: "    X       X       X       X   "
+      CX: "    X       X       X       X   "
+      S3: "X  XX XX            XXXX        "
+      S1: "X  XX XX            XXXX        "
+
+  coesao_c5ch:
+    name: Coesão - Corte 5 (rocar)
+    color: "#715CD0"
+    tracks:
+      #   "1---2---3---4---1---2---3---4---
+      CH: "X--XX--XX--XX--XX--XX--XX--XX--X"
+      AG: "    X       X       X       X   "
+     #TB: "    X       X       X       X   "
+      RP: "    X       X       X       X   "
+      CX: "    X       X       X       X   "
+      S3: "X  XX XX            XXXX        "
+      S1: "X  XX XX            XXXX        "
+
+  #
+  # Si hubiese tamborim, el orden de entrada sería:
+  # - CH
+  # - TB
+  # - AG
+  # - RP
+  # - CX
+  #
+  # (alternando metal/parche)
+  #
+
+  coesao_c#tb:
+    name: Coesão - Corte 5 (tamborim)
+    color: "#8574D6"
+    tracks:
+      #   "1---2---3---4---1---2---3---4---
+      CH: "X--XX--XX--XX--XX--XX--XX--XX--X"
+      AG: "    X       X       X       X   "
+     #TB: "X X X  X X XX   X X X  X X XX   "
+      RP: "    X       X       X       X   "
+      CX: "    X       X       X       X   "
+      S3: "X  XX XX            XXXX        "
+      S1: "X  XX XX            XXXX        "
+
+  coesao_c5rp:
+    name: Coesão - Corte 5 (repe)
+    color: "#8574D6"
+    tracks:
+      #   "1---2---3---4---1---2---3---4---
+      CH: "X--XX--XX--XX--XX--XX--XX--XX--X"
+      AG: "    X       X       X       X   "
+     #TB: "X X X  X X XX   X X X  X X XX   "
+      RP: "X X X  X X XX   X X X  X X XX   "
+      CX: "    X       X       X       X   "
+      S3: "X  XX XX            XXXX        "
+      S1: "X  XX XX            XXXX        "
+
+  coesao_c5ag:
+    name: Coesão - Corte 5 (campanas)
+    color: "#9788DA"
+    tracks:
+      #   "1---2---3---4---1---2---3---4---
+      CH: "X--XX--XX--XX--XX--XX--XX--XX--X"
+      AG: "- - X  - - X XX - - X  - - X XX "
+     #TB: "X X X  X X XX   X X X  X X XX   "
+      RP: "X X X  X X XX   X X X  X X XX   "
+      CX: "    X       X       X       X   "
+      S3: "X  XX XX            XXXX        "
+      S1: "X  XX XX            XXXX        "
+
+  coesao_c5cx:
+    name: Coesão - Corte 5 (caixa)
+    color: "#AD88DA"
+    tracks:
+      #   "1---2---3---4---1---2---3---4---
+      CH: "X--XX--XX--XX--XX--XX--XX--XX--X"
+      AG: "- - X  - - X XX - - X  - - X XX "
+     #TB: "X X X  X X XX   X X X  X X XX   "
+      RP: "X X X  X X XX   X X X  X X XX   "
+      CX: "X-X-X--X-X-XX---X-X-X--X-X-XX---"
+      S3: "X  XX XX            XXXX        "
+      S1: "X  XX XX            XXXX        "
 
   calango-ctjv:
     name: Calango - Corte "tijeras" vertical
