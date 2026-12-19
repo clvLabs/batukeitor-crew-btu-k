@@ -21,7 +21,7 @@ score:
   c5i
   c5s c5s
   c5ch c5rp c5ag c5cx
-  c5fin
+  c_buey
   base2 base2
   ---
   c1fin
@@ -266,9 +266,9 @@ sections:
       S3: "X  XX XX            XXXX        "
       S1: "X  XX XX            XXXX        "
 
-  c5fin:
-    name: Corte 5 (fin)
-    color: "#CC88DA"
+  c_buey:
+    name: Corte "buey"
+    color: "#FF7373"
     tracks:
       #   "1---2---3---4---
       CH: "XX              "
