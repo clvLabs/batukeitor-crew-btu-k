@@ -427,7 +427,7 @@ sections:
   # (alternando metal/parche)
   #
 
-  coesao_c#tb:
+  coesao_c5tb:
     name: Coesão - Corte 5 (tamborim)
     color: "#8574D6"
     tracks:
