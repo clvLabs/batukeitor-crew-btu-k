@@ -1,9 +1,13 @@
 # Batukeitor score
 name: Samba de coesão
 
+# Intro "They want you": https://www.youtube.com/watch?v=InBXu-iY7cw&t=10s
+
 bpm: 100
 score:
-  intro
+  intro_a intro_a
+  intro_b_1 intro_b_2
+  intro_c
   ---
   base base
   c1
@@ -25,19 +29,58 @@ score:
 
 sections:
 
-  intro:
-    name: Intro
-    color: "#c3a012"
+  intro_a:
+    name: Intro A "They want you"
+    color: "#AB8C10"
+    tracks:
+      #   "1---2---3---4---1---2---3---4---1---2---3---4---1---2---3---4---"
+      CH: "                                X X X   X X X   X X XX XX X X   "
+      AG: "                                X X X   X X X   X X XX XX X X   "
+    # TB: "                                X X X   X X X   X X XX XX X X   "
+      RP: "X X X   X X X   X X XX XX X X                                   "
+      CX: "                                X X X   X X X   X X XX XX X X   "
+      S3: "                                X X X   X X X   X X XX XX X X   "
+      S1: "                                X X X   X X X   X X XX XX X X   "
+
+  intro_b_1:
+    name: Intro B 1 golpe
+    color: "#D9B214"
     tracks:
       #   "1---2---3---4---"
-      DD: "1   2   3       "
-      CH: "                "
-      AG: "                "
-    # TB: "                "
-      RP: "                "
-      CX: "                "
-      S3: "           XX XX"
-      S1: "                "
+      CH: "            X   "
+      AG: "            X   "
+    # TB: "            X   "
+      RP: "X  X  X X       "
+      CX: "            X   "
+      S3: "            X   "
+      S1: "            X   "
+
+  intro_b_2:
+    name: Intro B 2 golpes
+    color: "#D9B214"
+    tracks:
+      #   "1---2---3---4---"
+      CH: "          X X   "
+      AG: "          X X   "
+    # TB: "          X X   "
+      RP: "X  X  X X       "
+      CX: "          X X   "
+      S3: "          X X   "
+      S1: "          X X   "
+
+  intro_c:
+    name: Intro C
+    color: "#FFD018"
+    tracks:
+      #   "1---2---3---4---1---2---3---4---"
+      DD: "                1   2   3       "
+      CH: "                                "
+      AG: "                                "
+    # TB: "                                "
+      RP: "X  X  X X  X  X X               "
+      CX: "                                "
+      S3: "                           XX XX"
+      S1: "                                "
 
   base:
     name: Base
