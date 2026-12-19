@@ -50,9 +50,9 @@ name: Mix 2026-2027
 # - Samba de coesão: Break "buey"    (Añadido 261219)
 # - Samba de coesão: Base            (Añadido 261219)
 # - Samba de coesão: Corte 5         (Añadido 261219)
-# - Calango: Break "tijeras vertical"
-# - Calango: Base
-# - Calango: Break "tijeras horizontal" (falso final)
+# - Kalango: Break "tijeras vertical"
+# - Kalango: Base
+# - Kalango: Break "tijeras horizontal" (falso final)
 # - Samba Flor: Break 1
 # - Samba Flor: Base (MUY rapida, repe sin semis, y caja sin acentos)
 # - Samba Afro: Final
@@ -89,9 +89,9 @@ score:
   coesao_c5s coesao_c5s
   coesao_c5ch coesao_c5rp coesao_c5ag coesao_c5cx
   ---
-  calango-ctjv
-  calango-base calango-base calango-base calango-base
-  calango-ctjh
+  kalango-ctjv
+  kalango-base kalango-base kalango-base kalango-base
+  kalango-ctjh
   ---
   flor-c1
   flor-base flor-base flor-base flor-base
@@ -479,8 +479,8 @@ sections:
       S3: "X  XX XX            XXXX        "
       S1: "X  XX XX            XXXX        "
 
-  calango-ctjv:
-    name: Calango - Corte "tijeras" vertical
+  kalango-ctjv:
+    name: Kalango - Corte "tijeras" vertical
     color: "#35D6F2"
     timeSignature: 4/4
     tracks:
@@ -494,8 +494,8 @@ sections:
       S3: "XXXXX           XXXXX           XXXXX   XXXXX   XXXXX XXX  X  X "
       S1: "XXXXX           XXXXX           XXXXX   XXXXX   XXXXX           "
 
-  calango-base:
-    name: Calango - Base
+  kalango-base:
+    name: Kalango - Base
     color: "#a0c312"
     timeSignature: 4/4
     tracks:
@@ -509,8 +509,8 @@ sections:
       S3: "X  XX  XX  XX X X  XX  XX  XX X "
       S1: "X   X   X   X X X   X   X   X X "
 
-  calango-ctjh:
-    name: Calango - Corte "tijeras" horizontal (FALSO FINAL)
+  kalango-ctjh:
+    name: Kalango - Corte "tijeras" horizontal (FALSO FINAL)
     color: "#2490A3"
     timeSignature: 4/4
     tracks:
